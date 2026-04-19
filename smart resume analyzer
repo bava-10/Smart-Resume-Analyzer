@@ -1,0 +1,14 @@
+Smart Resume Analyzer AI
+Description
+This project analyzes resumes and provides feedback based on skills and structure.
+Features
+- Resume upload (PDF)
+- Skill detection
+- Resume scoring
+- Suggestions for improvement
+Tech Stack
+- Python
+- Streamlit
+- PyPDF2
+My Contribution
+I independently developed the complete application including resume parsing, analysis logic, and user interface.
